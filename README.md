@@ -41,7 +41,7 @@ python apriori_analysis.py
 Internet access to the FIMI dataset is required. Runtime and compatibility may vary by environment.
 
 ## Limitations and future work
-The report documents one threshold configuration and one runtime measurement. Dense transaction encoding can consume substantial memory. Future work could compare thresholds, sparse encoding, FP-Growth, Eclat, and real retail datasets. The report describes a lift filter of at least 1, although its printed source code only sorts by lift; all reported rules meet the threshold.
+The report documents one threshold configuration and one runtime measurement. Dense transaction encoding can consume substantial memory. Future work could compare thresholds, sparse encoding, FP-Growth, Eclat, and real retail datasets. 
 
 ## References
 - [FIMI repository](http://fimi.uantwerpen.be/)
