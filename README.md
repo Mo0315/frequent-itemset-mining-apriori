@@ -28,7 +28,7 @@ The rule `{825, 39} → {704}` achieved support of 1.035%, confidence of 87.19%,
 
 ## Project files
 - [Academic report](Data_Mining_Project.pdf)
-- `apriori_analysis.py` — reconstructed Python script from the report, if included.
+- `apriori_analysis.py` 
 
 ## Running the analysis
 If the Python script is included, install the dependencies and run:
