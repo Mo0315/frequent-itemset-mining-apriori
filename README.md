@@ -24,7 +24,7 @@ This academic project applies Apriori using Python and mlxtend to discover frequ
 | Maximum lift | 48.603461 |
 | Apriori runtime | 193.06 seconds |
 
-The rule `{825, 39} → {704}` achieved support of 1.035%, confidence of 87.19%, and lift of 48.60. This is an association in synthetic data, not evidence of causation or real customer behavior. Runtime was measured on an Intel i7-1255U with 16 GB RAM running Windows 11.
+The rule `{825, 39} → {704}` achieved support of 1.035%, confidence of 87.19%, and lift of 48.60. Runtime was measured on an Intel i7-1255U with 16 GB RAM running Windows 11.
 
 ## Project files
 - [Academic report](Data_Mining_Project.pdf)
